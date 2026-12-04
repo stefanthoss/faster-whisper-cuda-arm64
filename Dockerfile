@@ -1,8 +1,8 @@
 # Versions to bump for a release.
 ARG CUDA_VERSION=13.5.0
 ARG UBUNTU_VERSION=24.04
-ARG CTRANSLATE2_VERSION=4.9.1
-ARG WYOMING_FASTER_WHISPER_VERSION=3.9.1
+ARG CTRANSLATE2_VERSION=4.9.2
+ARG WYOMING_FASTER_WHISPER_VERSION=3.10.1
 # faster-whisper 1.2.1 calls av.open(metadata_errors=...), which av 19 removed.
 ARG AV_VERSION_SPEC="av>=11,<19"
 
